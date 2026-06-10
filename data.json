@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "updatedAt": "2026-06-10",
+  "apps": [
+    {
+      "id": "com.devitan.filmos",
+      "title": "Filmos - Analog Camera",
+      "shortDescription": "Analog film simulation camera with authentic filters and grain.",
+      "thumb": "https://raw.githubusercontent.com/devitan/app-data/main/thumbs/filmos.png",
+      "links": {
+        "android": "https://play.google.com/store/apps/details?id=com.devitan.filmos",
+        "ios": "https://apps.apple.com/vn/app/filmos-analog-camera-video/id6759767601"
+      }
+    },
+    {
+      "id": "com.devitan.filmoslab",
+      "title": "Filmos Lab - Analog Darkroom",
+      "shortDescription": "Turn film negatives into positives with pro-grade conversion.",
+      "thumb": "https://raw.githubusercontent.com/devitan/app-data/main/thumbs/filmoslab.png",
+      "links": {
+        "android": "https://play.google.com/store/apps/details?id=com.devitan.filmoslab",
+        "ios": "https://apps.apple.com/vn/app/filmos-lab-analog-darkroom/id6762355781"
+      }
+    }
+  ]
+}
